@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "CopyJob",
+    "displayName": "disc-data"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a6fc9875-ba04-b130-42e0-ffdb5b1f309d"
+  }
+}
